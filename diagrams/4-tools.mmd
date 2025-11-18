@@ -1,0 +1,22 @@
+graph LR
+    A[Solicitud Usuario] --> B{Agente con Tools}
+
+    B --> C{Seleccionar Herramienta}
+
+    C -->|precio/cotiza| D1[Tool: Stock Price]
+    C -->|técnico/RSI| D2[Tool: Technical Indicators]
+    C -->|portafolio| D3[Tool: Portfolio Analysis]
+    C -->|sector| D4[Tool: Sector Comparison]
+
+    D1 --> E[YFinance API]
+    D2 --> E
+    D3 --> E
+    D4 --> E
+
+    E --> F1[Cálculos NumPy/Pandas]
+    F1 --> G[Resultado Integrado]
+
+    style A fill:#4dabf7
+    style B fill:#ffd43b
+    style E fill:#ff6b6b
+    style G fill:#51cf66

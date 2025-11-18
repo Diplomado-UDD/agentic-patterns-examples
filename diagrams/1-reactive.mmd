@@ -1,0 +1,15 @@
+graph LR
+    A[Evento de Mercado] --> B{Detectar Patrón}
+    B -->|caída| C[Alerta Caída]
+    B -->|sube| D[Alerta Subida]
+    B -->|volumen| E[Alerta Volumen]
+    B -->|otro| F[Consulta General]
+    C --> G[YFinance API]
+    D --> G
+    E --> G
+    F --> G
+    G --> H[Respuesta Inmediata]
+
+    style A fill:#ff6b6b
+    style H fill:#51cf66
+    style G fill:#4dabf7

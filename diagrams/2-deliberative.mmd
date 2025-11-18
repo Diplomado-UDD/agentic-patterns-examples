@@ -1,0 +1,25 @@
+graph TD
+    A[Consulta de Inversión] --> B[Obtener Datos YFinance]
+    B --> C[Crear Estado de Análisis]
+    C --> D{Plan de 6 Pasos}
+
+    D --> E1[1. Análisis Técnico]
+    D --> E2[2. Análisis Fundamental]
+    D --> E3[3. Análisis Sentimiento]
+    D --> E4[4. Comparación Sectorial]
+    D --> E5[5. Evaluación Riesgos]
+    D --> E6[6. Recomendación BUY/HOLD/SELL]
+
+    E1 --> F[Gemini 2.0]
+    E2 --> F
+    E3 --> F
+    E4 --> F
+    E5 --> F
+    E6 --> F
+
+    F --> G[Integrar Resultados]
+    G --> H[Decisión de Inversión]
+
+    style A fill:#4dabf7
+    style F fill:#9775fa
+    style H fill:#51cf66

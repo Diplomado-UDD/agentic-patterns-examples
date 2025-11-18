@@ -1,0 +1,26 @@
+graph TB
+    A[Objetivo de Inversión] --> B{Tipo de Estrategia}
+
+    B -->|Conservador| C1[Plan Conservador]
+    B -->|Agresivo| C2[Plan Agresivo]
+    B -->|Dividendos| C3[Plan Dividendos]
+    B -->|Otro| C4[Plan Balanceado]
+
+    C1 --> D[Fase 1: Definir Objetivos]
+    C2 --> D
+    C3 --> D
+    C4 --> D
+
+    D --> E[Fase 2: Asset Allocation]
+    E --> F[Fase 3: Selección Instrumentos]
+    F --> G[Fase 4: Implementación]
+    G --> H[Fase 5: Monitoreo]
+    H --> I[Fase 6: Gestión Riesgos]
+
+    I --> J[Plan Completo]
+    J --> K[Ejecutar Fases]
+    K --> L[Portafolio Implementado]
+
+    style A fill:#4dabf7
+    style J fill:#ffd43b
+    style L fill:#51cf66
